@@ -9,8 +9,11 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@types/react-color": "^3.0.13",
+    "klinecharts": "^10.0.0-alpha5",
     "next": "^15.2.3",
     "react": "^19.0.0",
+    "react-color": "^2.19.3",
     "react-dom": "^19.0.0",
     "tailwindcss": "^4.0.15"
   },
